@@ -9,14 +9,16 @@ Our research focuses on:
 - False data injection attack detection and localization
 - Power system state recovery
 - Graph neural networks
-- Deep learning-based cybersecurity in smart grids
+- Transformer-based deep learning
 - Spatiotemporal feature extraction
+- Cybersecurity and resilience in smart grids
 
 ## Publications and Source Code
 
 | No. | Publication | Journal | Year | Resources |
 |:---:|:------------|:--------|:----:|:---------:|
 | 1 | A transformer and CNN-based hybrid model for localization detection of false data injection attacks in smart grids | Sustainable Energy, Grids and Networks | 2026 | [Paper](https://doi.org/10.1016/j.segan.2026.102150) · [Code](./2026-SEGAN-Transformer-CNN/2026-SEGAN-Transformer-CNN/) |
+| 2 | Cyber-Attack Resilience in Smart Grids: A Swin Transformer-Based FDIA Detection and Recovery Framework | IEEE Internet of Things Journal | 2026 | [Paper](https://doi.org/10.1109/JIOT.2025.3646214) · [Code](./2026-JIOT-Swin-Transformer/) |
 
 ## Publication Details
 
@@ -36,15 +38,70 @@ Our research focuses on:
 
 **Available materials:**
 
+- Transformer-CNN model implementation
 - Model training script
 - Model evaluation script
 - Software environment information
 
-The original datasets and pretrained model weights are not included in the current release.
+### 2. Swin Transformer for FDIA Detection and State Recovery
+
+**Title:** Cyber-Attack Resilience in Smart Grids: A Swin Transformer-Based FDIA Detection and Recovery Framework
+
+**Authors:** Mengna Sun, Huan Pan, Jingang Lai, Chunning Na, and Hu Li
+
+**Journal:** IEEE Internet of Things Journal
+
+**Volume:** 13, No. 5, March 2026
+
+**DOI:** https://doi.org/10.1109/JIOT.2025.3646214
+
+**Source Code:** [View Code](./2026-JIOT-Swin-Transformer/)
+
+**Available materials:**
+
+- Edge convolutional network (ECN) implementation
+- Swin Transformer model implementation
+- FDIA detection and localization scripts
+- State recovery example for the IEEE 118-bus system
+- Measurement noise experiment for the IEEE 300-bus system
+- Software dependency information
+
+**Test systems:**
+
+| Test System | Source Code |
+|:------------|:-----------:|
+| IEEE 14-bus system | [View](./2026-JIOT-Swin-Transformer/IEEE14/) |
+| IEEE 39-bus system | [View](./2026-JIOT-Swin-Transformer/IEEE39/) |
+| IEEE 118-bus system | [View](./2026-JIOT-Swin-Transformer/IEEE118/) |
+| IEEE 300-bus system | [View](./2026-JIOT-Swin-Transformer/IEEE300/) |
+
+## Software Requirements
+
+The implementations use the following software packages, depending on the specific project:
+
+- Python
+- PyTorch
+- PyTorch Geometric
+- TensorFlow
+- NumPy
+- Pandas
+- SciPy
+- Scikit-learn
+- Matplotlib
+
+Please refer to the README file in each project directory for specific requirements and instructions.
+
+## Data Availability
+
+The original simulation datasets and pretrained model weights are not included in the current releases.
+
+The source code is provided for academic research and methodological reference. Users are required to prepare compatible datasets for model training and evaluation.
+
+The distributed scripts have not been independently tested end to end in their current form.
 
 ## Citation
 
-If you use the source code or supporting materials provided in this repository, please cite the corresponding original publication.
+If you use the source code, models, or supporting materials provided in this repository, please cite the corresponding original publications.
 
 ## Contact
 
